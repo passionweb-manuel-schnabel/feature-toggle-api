@@ -1,0 +1,8 @@
+[feature("setAdditionalTyposcript")]
+    # Use custom typoscript if feature is enabled
+    config {
+        # Spam protect --> info@email.de => info(at)email.de
+        spamProtectEmailAddresses = 2
+        spamProtectEmailAddresses_atSubst = (at)
+    }
+[END]
